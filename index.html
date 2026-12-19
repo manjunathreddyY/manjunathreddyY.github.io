@@ -50,7 +50,9 @@ p{color:var(--sub)}
 figure{position:relative;isolation:isolate}
 figure img{display:block;width:100%;aspect-ratio: .94;object-fit:cover;border-radius:49% 49% 18px 18px}
 figure:before{content:'';position:absolute;inset:-10px -11px 10px 11px;border:1px solid var(--accent);opacity:.55;border-radius:49% 49% 18px 18px;z-index:-1}
-figure svg{position:absolute;width:18%;top:9%;left:0;color:var(--accent)}
+figure svg {
+    display: none;
+}
 .row{margin-bottom:32px}
 .row a,.repo time,.muted,#status{font-size:14px;color:var(--sub)}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
